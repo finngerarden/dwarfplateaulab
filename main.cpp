@@ -20,14 +20,33 @@ void fibonacci_sum() {
     (void)acc;
 }
 
+void triangular_number() {
+    int n = 12;
+    int tri = n * (n + 1) / 2;
+    (void)tri;
+}
+
+void is_prime() {
+    int n = 97;
+    bool prime = (n > 1);
+    for (int d = 2; d * d <= n; ++d) {
+        if (n % d == 0) { prime = false; break; }
+    }
+    (void)prime;
+}
+
 extern "C" int noble_prism();
-extern "C" void still_spruce();
-extern "C" void cedar_signal();
+extern "C" void sable_ember();
+extern "C" void lunar_orbit();
+extern "C" void serene_cove();
 
 int main() {
     integer_power();
     fibonacci_sum();
-    still_spruce();
-    cedar_signal();
+    triangular_number();
+    is_prime();
+    sable_ember();
+    lunar_orbit();
+    serene_cove();
     return noble_prism();
 }
